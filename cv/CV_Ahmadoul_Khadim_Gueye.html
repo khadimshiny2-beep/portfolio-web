@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV - Ahmadoul Khadim Gueye</title>
+  <style>
+    :root {
+      --text: #1a1a1a;
+      --muted: #444;
+      --accent: #5b4b8a;      /* Lain-inspired muted violet */
+      --accent-soft: #7a6aa8;
+      --accent-dark: #2f2550;
+      --rule: #5b4b8a;
+      --light-rule: #d8d2e8;
+      --banner-text: #f7f5fb;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: #fff; color: var(--text); font-family: Arial, Helvetica, sans-serif; font-size: 10pt; line-height: 1.35; }
+    .page { width: 210mm; min-height: 297mm; margin: 0 auto; padding: 11mm 14mm 10mm 14mm; background: #fff; }
+    .banner { margin: -11mm -14mm 4.5mm -14mm; padding: 8mm 14mm 6mm 14mm; background: linear-gradient(135deg, #2f2550 0%, var(--accent) 60%, #7a6aa8 100%); color: var(--banner-text); }
+    h1 { margin: 0; font-size: 22pt; letter-spacing: 0.5px; text-transform: uppercase; font-weight: 700; color: #fff; }
+    .title { margin: 2mm 0 0; font-size: 12.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; color: #ddd5f3; }
+    .contact { margin-top: 3mm; font-size: 9.2pt; color: #efeaf8; display: flex; flex-wrap: wrap; gap: 1.5mm 4mm; }
+    .contact-item { display: inline-flex; align-items: center; gap: 1.6mm; }
+    .contact a { color: #fff; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.35); }
+    .icon { width: 3.4mm; height: 3.4mm; flex: 0 0 3.4mm; display: inline-block; vertical-align: middle; }
+    section { margin-bottom: 3.8mm; }
+    h2 { margin: 0 0 2mm; font-size: 10.5pt; text-transform: uppercase; letter-spacing: 0.8px; font-weight: 700; color: var(--accent); border-bottom: 1.5px solid var(--rule); padding-bottom: 1mm; display: flex; align-items: center; gap: 2mm; }
+    h2 .icon { width: 4mm; height: 4mm; flex-basis: 4mm; color: var(--accent); }
+    p { margin: 0 0 2mm; }
+    .entry { margin-bottom: 2.2mm; }
+    .entry-head { display: flex; justify-content: space-between; gap: 8mm; align-items: baseline; }
+    .entry-title { font-weight: 700; font-size: 10.5pt; color: #1f1a33; }
+    .entry-date { font-size: 9.8pt; color: var(--accent-soft); white-space: nowrap; font-weight: 700; }
+    .entry-sub { font-size: 10pt; color: var(--muted); margin-top: 0.5mm; }
+    ul { margin: 1mm 0 0 0; padding-left: 4.5mm; }
+    li { margin-bottom: 0.5mm; }
+    .skills-grid { display: grid; grid-template-columns: 34mm 1fr; gap: 1.2mm 4mm; }
+    .skill-label { font-weight: 700; color: #2f2550; }
+    .more-projects { margin-top: 2mm; font-size: 10pt; }
+    .more-projects a { color: var(--accent); font-weight: 700; text-decoration: none; border-bottom: 1px solid var(--light-rule); display: inline-flex; align-items: center; gap: 1.5mm; }
+    @page { size: A4; margin: 0; }
+    @media print {
+      body { background: #fff; }
+      .page { width: auto; min-height: auto; margin: 0; padding: 11mm 14mm; }
+      a { color: var(--text); }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="banner">
+      <h1>Ahmadoul Khadim Gueye</h1>
+      <div class="title">Data Analyst Junior</div>
+      <div class="contact">
+        <span class="contact-item"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.5 7-11a7 7 0 1 0-14 0c0 4.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Dakar, Sénégal</span>
+        <span class="contact-item"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg><a href="mailto:khadimparsine2@gmail.com">khadimparsine2@gmail.com</a></span>
+        <span class="contact-item"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 8.5a1.56 1.56 0 1 1 0-3.12 1.56 1.56 0 0 1 0 3.12ZM5.6 9.9h2.68V19H5.6V9.9Zm4.36 0h2.56v1.24h.04c.36-.68 1.22-1.4 2.52-1.4 2.7 0 3.2 1.78 3.2 4.1V19h-2.68v-4.56c0-1.08-.02-2.48-1.52-2.48-1.52 0-1.76 1.18-1.76 2.4V19H9.96V9.9Z"/></svg><a href="https://www.linkedin.com/in/ahmadoul-khadim-gueye-b503743a6/">LinkedIn</a></span>
+        <span class="contact-item"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.61-3.37-1.18-3.37-1.18-.46-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.36 1.08 2.94.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85 0 1.7.11 2.5.33 1.9-1.29 2.74-1.02 2.74-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .26.18.58.69.48A10 10 0 0 0 12 2Z"/></svg><a href="https://github.com/khadimshiny2-beep">GitHub</a></span>
+        <span class="contact-item"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 4 5.8 4 9s-1.5 6.3-4 9c-2.5-2.7-4-5.8-4-9s1.5-6.3 4-9Z"/></svg><a href="https://khadimshiny2-beep.github.io/portfolio-web/">Portfolio</a></span>
+      </div>
+    </header>
+
+    <section>
+      <h2><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>Profil</h2>
+      <p>Étudiant en Licence Data &amp; Intelligence Artificielle à l'Université Rose Dieng France Sénégal, orienté analyse de données. Habitué à collecter, nettoyer, modéliser et visualiser des données avec Python et SQL pour en extraire des informations utiles. À l'aise avec le travail en équipe technique et le versionnement Git.</p>
+    </section>
+
+    <section>
+      <h2><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h6l2 2h10v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/><path d="M3 7V5a2 2 0 0 1 2-2h4l2 2h6a2 2 0 0 1 2 2v2"/></svg>Projets</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Prédiction des prix RAM — Régression linéaire</div>
+          <div class="entry-date">Projet académique</div>
+        </div>
+        <div class="entry-sub">Python, NumPy, Jupyter Notebook, Matplotlib</div>
+        <ul>
+          <li>Analyse exploratoire et modélisation d'une tendance de prix à partir de données historiques.</li>
+          <li>Implémentation et évaluation d'une régression linéaire pour prédire l'évolution des prix.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Prétraitement et nettoyage de données médicales</div>
+          <div class="entry-date">Projet académique</div>
+        </div>
+        <div class="entry-sub">Python (pur)</div>
+        <ul>
+          <li>Nettoyage, structuration et préparation de données brutes pour les rendre exploitables.</li>
+          <li>Travail sur la qualité des données sans dépendance à des bibliothèques externes de traitement.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Conception d'une base de données</div>
+          <div class="entry-date">Projet académique</div>
+        </div>
+        <div class="entry-sub">Merise, SQL, PostgreSQL</div>
+        <ul>
+          <li>Modélisation du système, rédaction du schéma SQL (DDL) et peuplement de la base.</li>
+          <li>Structuration des données pour permettre des requêtes et exploitations fiables.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Portfolio web personnel</div>
+          <div class="entry-date">Projet personnel</div>
+        </div>
+        <div class="entry-sub">HTML, CSS, JavaScript, GitHub Pages</div>
+        <ul>
+          <li>Conception et mise en ligne d'un portfolio présentant mon parcours, mes projets et mes compétences.</li>
+        </ul>
+      </div>
+
+      <p class="more-projects"><a href="https://github.com/khadimshiny2-beep"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.61-3.37-1.18-3.37-1.18-.46-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.36 1.08 2.94.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85 0 1.7.11 2.5.33 1.9-1.29 2.74-1.02 2.74-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .26.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>Plus de projets sur GitHub</a></p>
+    </section>
+
+    <section>
+      <h2><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.9 6 6.6.9-4.8 4.5 1.2 6.6-5.9-3.2-5.9 3.2 1.2-6.6L2.5 8.9 9.1 8z"/></svg>Compétences</h2>
+      <div class="skills-grid">
+        <div class="skill-label">Analyse de données</div>
+        <div>Python, SQL, Pandas, NumPy, Matplotlib, Jupyter</div>
+
+        <div class="skill-label">Bases de données</div>
+        <div>PostgreSQL, MongoDB, modélisation Merise</div>
+
+        <div class="skill-label">Développement</div>
+        <div>C, JavaScript, HTML, CSS, Bash</div>
+
+        <div class="skill-label">Outils &amp; environnement</div>
+        <div>Git, Linux, NixOS, Arch/Omarchy, Conda</div>
+
+        <div class="skill-label">Langues</div>
+        <div>Français (langue maternelle), Anglais (opérationnel)</div>
+      </div>
+    </section>
+
+    <section>
+      <h2><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-4 9 4-9 4-9-4z"/><path d="M7 11v4c0 1.7 2.2 3 5 3s5-1.3 5-3v-4"/></svg>Formation</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Licence Data &amp; Intelligence Artificielle</div>
+          <div class="entry-date">2026 — En cours</div>
+        </div>
+        <div class="entry-sub">Université Rose Dieng France Sénégal — Dakar, Sénégal</div>
+        <ul>
+          <li>Matières pertinentes : analyse et algèbre linéaire avec NumPy, systèmes de gestion de bases de données, programmation C et gestion mémoire, systèmes Windows et outils de commandes.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
