@@ -18,6 +18,7 @@ const PINNED = [
   "Project_Python1_LDIA",
   "Cool-python-stuff",
   "Nix-Config",
+  "estimation_salaires_datascience",
 ];
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -164,9 +165,7 @@ if (repos) {
       if (c && Array.isArray(c.d) && Date.now() - c.t < TTL) return c.d;
     } catch {}
     const res = await fetch(
-      "https://api.github.com/users/" +
-        USER +
-        "/repos?sort=pushed&per_page=100",
+      "https://api.github.com/users/" + USER + "/repos?sort=pushed&per_page=100",
       {
         headers: { Accept: "application/vnd.github+json" },
         referrerPolicy: "no-referrer",
@@ -205,16 +204,10 @@ if (repos) {
           mk("span", 0, r.lang || "n/a"),
           mk("span", 0, "★ " + r.stars + (r.date ? " · " + r.date : "")),
         );
-        a.append(
-          mk("h3", 0, r.name),
-          mk("p", 0, r.desc || "Pas de description."),
-          m,
-        );
+        a.append(mk("h3", 0, r.name), mk("p", 0, r.desc || "Pas de description."), m);
         repos.append(a);
       });
-    $("#st").textContent = live
-      ? "signal : GitHub en direct"
-      : "signal perdu : données locales";
+    $("#st").textContent = live ? "signal : GitHub en direct" : "signal perdu : données locales";
   };
   load()
     .then((d) => render(d.length ? d : FALLBACK, d.length > 0))
@@ -233,13 +226,11 @@ if (f)
       f.elements.email.checkValidity();
     msg.className = ok ? "" : "err";
     if (!ok) {
-      msg.textContent =
-        "Remplissez tous les champs avec une adresse e-mail valide.";
+      msg.textContent = "Remplissez tous les champs avec une adresse e-mail valide.";
       return;
     }
     const subject = "[Portfolio] " + v("sujet").replace(/[\r\n]+/g, " ");
-    const body =
-      v("message") + "\n\n" + v("prenom") + " " + v("nom") + "\n" + v("email");
+    const body = v("message") + "\n\n" + v("prenom") + " " + v("nom") + "\n" + v("email");
     location.href =
       "mailto:" +
       addr +
@@ -247,6 +238,5 @@ if (f)
       encodeURIComponent(subject) +
       "&body=" +
       encodeURIComponent(body);
-    msg.textContent =
-      "Votre application mail va s'ouvrir. Il ne reste qu'à envoyer.";
+    msg.textContent = "Votre application mail va s'ouvrir. Il ne reste qu'à envoyer.";
   });
